@@ -1,7 +1,4 @@
-<a href="https://hh.shisanerliu.party/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" alt="轨道档案 · otherworldly / phhde2006 · 做网页、做应用，做一点点会响的东西。 / I build websites, build apps, and make a few things that make a sound." width="100%">
-</picture></a>
+<a href="https://hh.shisanerliu.party/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="轨道档案 · otherworldly / phhde2006 · 做网页、做应用，做一点点会响的东西。 / I build websites, build apps, and make a few things that make a sound." width="100%"></picture></a>
 
 **做网页、做应用，做一点点会响的东西。**<br>
 I build websites, build apps, and make a few things that make a sound.
@@ -10,10 +7,7 @@ I build websites, build apps, and make a few things that make a sound.
 
 ## 能力剖面 / Capability matrix
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/strip-dark.svg">
-  <img src="assets/strip-light.svg" alt="系统与 AI、Android 与离线、Web 与 3D、共创交付 / Systems and AI, offline Android, Web and 3D, collaboration" width="100%">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/strip-dark.svg"><img src="assets/strip-light.svg" alt="系统与 AI、Android 与离线、Web 与 3D、共创交付 / Systems and AI, offline Android, Web and 3D, collaboration" width="100%"></picture>
 
 我把常用功能尽量留在本机。换一个 AI 助手，还能找回上次的项目决策。厨房里断了网，照样能翻到下一步。
 
@@ -21,10 +15,7 @@ EN — I build local-first tools, from a shared memory store for AI assistants t
 
 ## 核心机体档案 / Selected units
 
-<a href="https://github.com/phhde2006/ProjectMemoryOS"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/unit-01-dark.svg">
-  <img src="assets/unit-01-light.svg" alt="UNIT-01 · ProjectMemoryOS · v2.1.0 · RELEASE · WINDOWS 11 x64   /   39 MCP TOOLS   /   SQLITE WAL" width="100%">
-</picture></a>
+<a href="https://github.com/phhde2006/ProjectMemoryOS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/unit-01-dark.svg"><img src="assets/unit-01-light.svg" alt="UNIT-01 · ProjectMemoryOS · v2.1.0 · RELEASE · WINDOWS 11 x64   /   39 MCP TOOLS   /   SQLITE WAL" width="100%"></picture></a>
 
 [**ProjectMemoryOS**](https://github.com/phhde2006/ProjectMemoryOS)　`v2.1.0`
 
@@ -34,10 +25,7 @@ EN — A local memory system for Windows 11. It gives AI assistants 39 MCP tools
 
 <sub>Python · PySide6 · FastAPI · FastMCP · SQLite WAL</sub>
 
-<a href="https://github.com/phhde2006/lingchu-ai-chef"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/unit-02-dark.svg">
-  <img src="assets/unit-02-light.svg" alt="UNIT-02 · 灵厨 / LingChu · v1.5.0 · RELEASE · ANDROID API 29+   /   COMPOSE   /   FASTAPI" width="100%">
-</picture></a>
+<a href="https://github.com/phhde2006/lingchu-ai-chef"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/unit-02-dark.svg"><img src="assets/unit-02-light.svg" alt="UNIT-02 · 灵厨 / LingChu · v1.5.0 · RELEASE · ANDROID API 29+   /   COMPOSE   /   FASTAPI" width="100%"></picture></a>
 
 [**灵厨 / LingChu**](https://github.com/phhde2006/lingchu-ai-chef)　`v1.5.0`
 
@@ -47,10 +35,7 @@ EN — Pick ingredients to cook offline from the first launch. Optional photo re
 
 <sub>Kotlin · Jetpack Compose · Material 3 · FastAPI</sub>
 
-<a href="https://github.com/phhde2006/bake-lite"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/unit-03-dark.svg">
-  <img src="assets/unit-03-light.svg" alt="UNIT-03 · 甜帮帮 / bake-lite · v1.8.1 · ANDROID + PWA · 530 RECIPES   /   28 GUIDES   /   LOCAL RAG" width="100%">
-</picture></a>
+<a href="https://github.com/phhde2006/bake-lite"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/unit-03-dark.svg"><img src="assets/unit-03-light.svg" alt="UNIT-03 · 甜帮帮 / bake-lite · v1.8.1 · ANDROID + PWA · 530 RECIPES   /   28 GUIDES   /   LOCAL RAG" width="100%"></picture></a>
 
 [**甜帮帮 / bake-lite**](https://github.com/phhde2006/bake-lite)　`v1.8.1`
 
@@ -60,10 +45,7 @@ EN — An offline baking companion with 530 recipes and 28 Chinese guides. On An
 
 <sub>React · TypeScript · Capacitor 6 · IndexedDB · Local RAG</sub>
 
-<a href="https://github.com/phhde2006/stow"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/unit-04-dark.svg">
-  <img src="assets/unit-04-light.svg" alt="UNIT-04 · 暂放 / Stow · v1.0.6 · CO-BUILT · ANDROID 10+   /   ORIGINOS 6   /   OFFLINE" width="100%">
-</picture></a>
+<a href="https://github.com/phhde2006/stow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/unit-04-dark.svg"><img src="assets/unit-04-light.svg" alt="UNIT-04 · 暂放 / Stow · v1.0.6 · CO-BUILT · ANDROID 10+   /   ORIGINOS 6   /   OFFLINE" width="100%"></picture></a>
 
 [**暂放 / Stow**](https://github.com/phhde2006/stow)　`v1.0.6`
 
@@ -73,10 +55,7 @@ EN — An offline inbox for short-lived notes and images. I built the initial pr
 
 <sub>Kotlin · Android 10+ · OriginOS 6</sub>
 
-<a href="https://github.com/phhde2006/shiyue"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/unit-05-dark.svg">
-  <img src="assets/unit-05-light.svg" alt="UNIT-05 · 视乐 / ShiYue · v2.0.0 · WEB + APPS · WEB AUDIO   /   154 INSTRUMENTS   /   0 CANVAS" width="100%">
-</picture></a>
+<a href="https://github.com/phhde2006/shiyue"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/unit-05-dark.svg"><img src="assets/unit-05-light.svg" alt="UNIT-05 · 视乐 / ShiYue · v2.0.0 · WEB + APPS · WEB AUDIO   /   154 INSTRUMENTS   /   0 CANVAS" width="100%"></picture></a>
 
 [**视乐 / ShiYue**](https://github.com/phhde2006/shiyue)　`v2.0.0`　[在线演奏 / Play ↗](https://phhde2006.github.io/shiyue/)
 
@@ -86,10 +65,7 @@ EN — A playable orchestra built from native HTML controls and 154 sampled inst
 
 <sub>HTML · CSS · Web Audio · MIDI</sub>
 
-<a href="https://github.com/phhde2006/longhui-hometown"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/unit-06-dark.svg">
-  <img src="assets/unit-06-light.svg" alt="UNIT-06 · 山河有故人 / LONGHUI · WEB / 3D · RESEARCH · HUNAN   /   THREE.JS   /   MAPLIBRE GL JS" width="100%">
-</picture></a>
+<a href="https://github.com/phhde2006/longhui-hometown"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/unit-06-dark.svg"><img src="assets/unit-06-light.svg" alt="UNIT-06 · 山河有故人 / LONGHUI · WEB / 3D · RESEARCH · HUNAN   /   THREE.JS   /   MAPLIBRE GL JS" width="100%"></picture></a>
 
 [**山河有故人 / LONGHUI**](https://github.com/phhde2006/longhui-hometown)　`WEB / 3D`
 
@@ -99,10 +75,7 @@ EN — Explore Longhui in 3D through sound-reactive landscapes and a hands-on wo
 
 <sub>React · TypeScript · Three.js · R3F · GLSL · MapLibre</sub>
 
-<a href="https://hh.shisanerliu.party/#works"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/unit-07-dark.svg">
-  <img src="assets/unit-07-light.svg" alt="UNIT-07 · 听屿 / TingYu · ANDROID 1.2 · PORTFOLIO ONLY · FOCUS TIMER   /   SOUNDSCAPES   /   MIXER" width="100%">
-</picture></a>
+<a href="https://hh.shisanerliu.party/#works"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/unit-07-dark.svg"><img src="assets/unit-07-light.svg" alt="UNIT-07 · 听屿 / TingYu · ANDROID 1.2 · PORTFOLIO ONLY · FOCUS TIMER   /   SOUNDSCAPES   /   MIXER" width="100%"></picture></a>
 
 [**听屿 / TingYu**](https://hh.shisanerliu.party/#works)　`ANDROID 1.2`　`PORTFOLIO ONLY`
 
@@ -114,10 +87,7 @@ EN — A soundscape mixer and focus timer. The portfolio shows the lighthouse ti
 
 ## 作品集 / Portfolio
 
-<a href="https://hh.shisanerliu.party/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.svg">
-  <img src="assets/portfolio-light.svg" alt="otherworldly 的作品集 / Portfolio · 听屿、网页实验与创作笔记" width="100%">
-</picture></a>
+<a href="https://hh.shisanerliu.party/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.svg"><img src="assets/portfolio-light.svg" alt="otherworldly 的作品集 / Portfolio · 听屿、网页实验与创作笔记" width="100%"></picture></a>
 
 [去作品集看听屿、网页实验与创作笔记 ↗](https://hh.shisanerliu.party/)<br>
 Explore TingYu, browser experiments and notes from the workshop.
@@ -134,10 +104,7 @@ Explore TingYu, browser experiments and notes from the workshop.
 
 [作品集联系页 / Get in touch ↗](https://hh.shisanerliu.party/#contact)　·　[GitHub @phhde2006](https://github.com/phhde2006)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-  <img src="assets/footer-light.svg" alt="MITNC-1.0 · LICENSE / 许可" width="100%">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img src="assets/footer-light.svg" alt="MITNC-1.0 · LICENSE / 许可" width="100%"></picture>
 
 <sub>本主页原创内容采用 <a href="https://github.com/phhde2006/phhde2006/blob/main/LICENSE">MITNC-1.0</a>（MIT + NO CLAUDE）。各项目及第三方内容以各自许可为准。<br>
 Original profile content is licensed under MITNC-1.0. Each project and third-party work retains its own terms.</sub>
