@@ -3,13 +3,11 @@
 **做网页、做应用，做一点点会响的东西。**<br>
 I build websites, build apps, and make a few things that make a sound.
 
-[作品集 / Portfolio](https://hh.shisanerliu.party/) · [视乐 / Play](https://phhde2006.github.io/shiyue/) · [联系 / Contact](https://hh.shisanerliu.party/#contact)
+[作品集 / Portfolio](https://hh.shisanerliu.party/) · [视乐 / Play](https://phhde2006.github.io/shiyue/) · [联系 / Contact](mailto:shishuaigede@gmail.com)
 
 ## 能力剖面 / Capability matrix
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/strip-dark.svg"><img src="assets/strip-light.svg" alt="系统与 AI、Android 与离线、Web 与 3D、共创交付 / Systems and AI, offline Android, Web and 3D, collaboration" width="100%"></picture>
-
-我把常用功能尽量留在本机。换一个 AI 助手，还能找回上次的项目决策。厨房里断了网，照样能翻到下一步。
 
 EN — I build local-first tools, from a shared memory store for AI assistants to recipe apps that work offline. On the web, I make instruments and 3D places to explore.
 
@@ -101,6 +99,8 @@ Explore TingYu, browser experiments and notes from the workshop.
 | 音频与三维 | Web Audio · Three.js · GLSL · MapLibre | 05 · 06 |
 
 ## 联系 / Contact
+
+邮箱 / Email　[shishuaigede@gmail.com](mailto:shishuaigede@gmail.com)
 
 [作品集联系页 / Get in touch ↗](https://hh.shisanerliu.party/#contact)　·　[GitHub @phhde2006](https://github.com/phhde2006)
 
